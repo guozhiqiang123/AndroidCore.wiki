@@ -1,0 +1,1 @@
+[lib-core](http://www.baidu.com/)
