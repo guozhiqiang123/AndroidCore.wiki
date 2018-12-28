@@ -1,1 +1,1 @@
-* lib-core
+* [lib-core](README.md)
