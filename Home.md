@@ -1,1 +1,1 @@
-[lib-core](https://github.com/guozhiqiang123/AndroidCore/README.md)
+Home
