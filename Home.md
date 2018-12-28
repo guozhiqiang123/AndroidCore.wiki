@@ -1,1 +1,1 @@
-(https://github.com/guozhiqiang123/AndroidCore/blob/HEAD/README.md)
+https://github.com/guozhiqiang123/AndroidCore/blob/HEAD/README.md
