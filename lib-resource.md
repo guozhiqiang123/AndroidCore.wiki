@@ -20,4 +20,4 @@ copy一份，不仅在版本迭代中不易维护，更重要的是会造成包�
 - GlobalConfiguration:全局配置类（建议全局唯一）
 
 ### 公共引用
-![aaa](/img/20181229144801.png)
+![aaa](https://github.com/guozhiqiang123/AndroidCore/blob/master/img/20181229144801.png)
