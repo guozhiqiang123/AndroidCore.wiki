@@ -207,7 +207,7 @@ public class BluetoothPresenter extends BaseBluetooth{
 省去搜索的过程----即“设备绑定”
 - [BluetoothKit](https://github.com/dingjikerbo/Android-BluetoothKit)内部仍然使用的是Service进行搜索操作的，我们都
 知道在Service中进行耗时操作可能会卡主线程，所以建议搜索应“短时多次”,即每一次搜索的时间不宜过长
-- 低功耗蓝牙虽然相比传统蓝牙耗电低了许多，单蓝牙数据通信仍然是高功耗的操作，建议在搜索到目标蓝牙的时候就停止搜索；
+- 低功耗蓝牙虽然相比传统蓝牙耗电低了许多，但蓝牙数据通信仍然是高功耗的操作，建议在搜索到目标蓝牙的时候就停止搜索；
 在数据传输完成的时候主动断开连接
 - 如果是在Fragment中进行蓝牙操作，建议在onStop()中就进行资源回收。因为蓝牙断开、蓝牙开启都是耗时操作，如果该Fragment
 在极短的时间内被重用，onDestroy()根本不会被回调，导致资源不被释放，造成内存泄漏。总之，在Fragment中进行蓝牙操作，
