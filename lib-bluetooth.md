@@ -37,7 +37,7 @@ public class BluetoothStore implements AppLifecycle {
     }
 }
 ```
-如果有想单独使用该lib，而不想依赖lib-core的朋友，可以如下这样下，并在Application中初始化。
+如果有想单独使用该lib，而不想依赖lib-core的朋友，可以如下这样写，并在Application中初始化。
 ```java
 public class BluetoothStore {
     private static BluetoothClient client;
